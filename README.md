@@ -80,7 +80,7 @@ Project **mendukung Vercel** secara penuh (Next.js 16, App Router, output standa
 2. Import di [vercel.com/new](https://vercel.com/new). Vercel otomatis mendeteksi **Next.js**.
 3. Package manager **pnpm** otomatis terdeteksi (`packageManager` + `pnpm-lock.yaml`).
 4. **Build command** `pnpm build`, **install** `pnpm install --frozen-lockfile` (sudah di-set di `vercel.json`).
-5. `engines.node` = `>=20.9.0`; pilih Node 20/22/24 di Vercel.
+5. `engines.node` = `>=20.19.0` (Next.js 16 butuh >=20.9.0, pnpm 12 butuh >=20.19.0); pilih Node 20/22/24 di Vercel.
 6. Konten sepenuhnya statis (data dari JSON); tidak perlu env/secret.
 
 
