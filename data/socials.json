@@ -1,0 +1,23 @@
+{
+  "main": {
+    "label": "GitHub",
+    "url": "https://github.com/razaelmahasaputra",
+    "handle": "@razaelmahasaputra",
+    "brand": "Github",
+    "note": "Sosial utama."
+  },
+  "others": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/razaelmahasaputra",
+      "handle": "@razaelmahasaputra",
+      "brand": "Instagram"
+    },
+    {
+      "label": "Website",
+      "url": "https://www.razael-fox.my.id",
+      "handle": "www.razael-fox.my.id",
+      "brand": null
+    }
+  ]
+}

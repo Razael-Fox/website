@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Cosmos Bot",
+    "url": "https://github.com/Razael-Fox/cosmos",
+    "description": "Cosmos Bot - A WhatsApp Bot for the Global Community",
+    "tags": ["TypeScript", "WhatsApp", "Bot"],
+    "platform": "github"
+  },
+  {
+    "title": "Mux-NF",
+    "url": "https://github.com/Razael-Fox/Mux-NF",
+    "description": "A CLI with TUI to manage NerdFont in Termux.",
+    "tags": ["Termux", "CLI", "TUI", "NerdFont"],
+    "platform": "github"
+  },
+  {
+    "title": "userscripts",
+    "url": "https://github.com/razaelmahasaputra/userscripts",
+    "description": "Koleksi personal userscript (Violentmonkey/Tampermonkey) untuk kemudahan browsing",
+    "tags": ["JavaScript", "Userscript", "Violentmonkey", "Tampermonkey"],
+    "platform": "github"
+  }
+]
